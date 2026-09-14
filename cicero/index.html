@@ -1,195 +1,63 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>História do Neymar</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #063b24;
-            color: white;
-        }
-
-        header {
-            background: #075e34;
-            text-align: center;
-            padding: 60px 20px;
-        }
-
-        h1 {
-            color: #ffdf00;
-            font-size: 50px;
-            margin: 0;
-        }
-
-        header p {
-            font-size: 20px;
-        }
-
-        main {
-            max-width: 900px;
-            margin: auto;
-            padding: 30px 20px;
-        }
-
-        section {
-            background: white;
-            color: #222;
-            margin: 25px 0;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px black;
-        }
-
-        h2 {
-            color: #075e34;
-        }
-
-        .ano {
-            color: #075e34;
-            font-size: 25px;
-            font-weight: bold;
-        }
-
-        footer {
-            text-align: center;
-            background: #022416;
-            padding: 25px;
-        }
-
-        @media (max-width: 600px) {
-            h1 {
-                font-size: 35px;
-            }
-        }
-    </style>
+    <title>Formulário Simples</title>
 </head>
 
 <body>
 
-    <header>
-        <h1>NEYMAR JR.</h1>
-        <p>A história de um dos maiores talentos do futebol brasileiro</p>
-    </header>
+    <h2>Formulário de Cadastro</h2>
 
-    <main>
+    <form action="#" method="POST">
 
-        <section>
-            <h2>Quem é Neymar?</h2>
-            <p>
-                Neymar da Silva Santos Júnior nasceu em 5 de fevereiro de 1992,
-                em Mogi das Cruzes, São Paulo. Desde criança, demonstrava grande
-                habilidade com a bola e sonhava em se tornar jogador profissional.
-            </p>
-        </section>
+        <!-- Campo para Nome -->
+        <p>
+            <label for="nome">Nome Completo:</label><br>
+            <input type="text" id="nome" name="nome"
+                   placeholder="Digite seu nome" required>
+        </p>
 
-        <section>
-            <div class="ano">1992</div>
-            <h2>O nascimento</h2>
-            <p>
-                Neymar nasceu em Mogi das Cruzes, no estado de São Paulo.
-                Seu pai, Neymar Santos Sr., teve um papel importante em sua
-                formação e carreira.
-            </p>
-        </section>
+        <!-- Campo para E-mail -->
+        <p>
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="seuemail@exemplo.com" required>
+        </p>
 
-        <section>
-            <div class="ano">2003</div>
-            <h2>O Santos</h2>
-            <p>
-                Ainda criança, Neymar chegou às categorias de base do Santos
-                Futebol Clube. Foi no clube que começou a desenvolver seu
-                talento e a chamar atenção no futebol brasileiro.
-            </p>
-        </section>
+        <!-- Campo para Senha -->
+        <p>
+            <label for="senha">Senha:</label><br>
+            <input type="password" id="senha" name="senha" required>
+        </p>
 
-        <section>
-            <div class="ano">2009</div>
-            <h2>Estreia profissional</h2>
-            <p>
-                Neymar fez sua estreia como jogador profissional pelo Santos.
-                Rapidamente conquistou espaço na equipe e começou a ser
-                considerado uma das grandes promessas do futebol brasileiro.
-            </p>
-        </section>
+        <!-- Campo de Seleção (Dropdown) -->
+        <p>
+            <label for="assunto">Assunto:</label><br>
 
-        <section>
-            <div class="ano">2011</div>
-            <h2>Copa Libertadores</h2>
-            <p>
-                Neymar foi um dos principais jogadores do Santos na conquista
-                da Copa Libertadores da América de 2011.
-            </p>
-        </section>
+            <select id="assunto" name="assunto">
+                <option value="duvida">Dúvida</option>
+                <option value="sugestao">Sugestão</option>
+                <option value="suporte">Suporte</option>
+            </select>
+        </p>
 
-        <section>
-            <div class="ano">2013</div>
-            <h2>Barcelona</h2>
-            <p>
-                Em 2013, Neymar se transferiu para o Barcelona, da Espanha.
-                No clube espanhol, jogou ao lado de grandes estrelas como
-                Lionel Messi e Luis Suárez.
-            </p>
-        </section>
+        <!-- Caixa de Texto Grande -->
+        <p>
+            <label for="mensagem">Mensagem:</label><br>
 
-        <section>
-            <div class="ano">2015</div>
-            <h2>Champions League</h2>
-            <p>
-                Neymar conquistou a UEFA Champions League pelo Barcelona na
-                temporada 2014-2015. Na mesma temporada, o clube conquistou
-                importantes títulos.
-            </p>
-        </section>
+            <textarea id="mensagem" name="mensagem"
+                      rows="4" cols="30"
+                      placeholder="Escreva sua mensagem aqui..."></textarea>
+        </p>
 
-        <section>
-            <div class="ano">2017</div>
-            <h2>Paris Saint-Germain</h2>
-            <p>
-                Neymar foi contratado pelo Paris Saint-Germain em uma das
-                transferências mais caras da história do futebol. Na França,
-                tornou-se um dos principais jogadores da equipe.
-            </p>
-        </section>
+        <!-- Botão de Envio -->
+        <p>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </p>
 
-        <section>
-            <div class="ano">2023</div>
-            <h2>Al-Hilal</h2>
-            <p>
-                Neymar deixou o futebol europeu e foi contratado pelo Al-Hilal,
-                da Arábia Saudita, iniciando uma nova etapa de sua carreira.
-            </p>
-        </section>
-
-        <section>
-            <div class="ano">2025</div>
-            <h2>Retorno ao Santos</h2>
-            <p>
-                Neymar retornou ao Santos, clube onde começou sua carreira
-                profissional, reencontrando a torcida que acompanhou seu
-                surgimento como jogador.
-            </p>
-        </section>
-
-        <section>
-            <h2>Curiosidades</h2>
-            <ul>
-                <li>Neymar é conhecido por seus dribles e criatividade.</li>
-                <li>Foi revelado pelo Santos.</li>
-                <li>Conquistou a Libertadores em 2011.</li>
-                <li>Foi campeão olímpico com o Brasil em 2016.</li>
-                <li>É um dos maiores artilheiros da história da Seleção Brasileira.</li>
-            </ul>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>Site sobre a história de Neymar Jr.</p>
-    </footer>
+    </form>
 
 </body>
 </html>
